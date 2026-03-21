@@ -2,54 +2,50 @@
 
 🎓 Computer Science Engineering Graduate from VIT  
 🔐 Aspiring Cybersecurity Analyst  
-💻 Passionate about Cybersecurity, Machine Learning, and Intelligent Systems  
+💻 Passionate about Cybersecurity, Machine Learning, and System Design  
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-🔹 **AI-Driven Adaptive Learning System with Emotion Recognition**  
-- Developed an AI-based system that adapts learning content based on user emotions  
-- Implemented machine learning techniques for emotion detection  
+🔐 **Password Strength Analyzer**  
+- Python-based tool for password security analysis  
+- Uses regex validation and SHA-256 hashing  
+👉 https://github.com/MUKILVANNAN-M/password-strength-analyzer  
 
-🔹 **E-Commerce Product Price Prediction System**  
-- Built a machine learning model to predict product price trends  
-- Performed data preprocessing and predictive modelling  
+🌐 **Network Port Scanner**  
+- Python socket-based tool for scanning open ports  
+- Detects services and network vulnerabilities  
+👉 https://github.com/MUKILVANNAN-M/network-port-scanner  
 
-🔹 **Cryptography Algorithms Implementation**  
-- Implemented RSA, SHA, MD5, and ElGamal algorithms  
-- Explored secure communication and encryption techniques  
+🧠 **AI Adaptive Learning System**  
+- Emotion-based content personalization using ML  
+
+📊 **E-Commerce Price Prediction**  
+- Regression-based ML model for price forecasting  
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming:**  
-Python | C++ | Java  
-
-**Cybersecurity:**  
-RSA | SHA | MD5 | ElGamal  
-
-**Machine Learning:**  
-Data Preprocessing | Classification | Predictive Modelling  
-
-**Tools:**  
-Git | GitHub | SQL | Linux | Jupyter Notebook  
+- Python | C++ | Java  
+- Machine Learning | NLP  
+- Cybersecurity | Networking  
+- Git | Linux | SQL  
 
 ---
 
 ## 📚 Currently Learning
-- Cybersecurity fundamentals  
-- Network security  
-- Cloud security (AWS basics)  
+- Advanced Cybersecurity Concepts  
+- Network Security  
+- Cloud Security (AWS)  
 
 ---
 
 ## 📫 Connect With Me
-
 🔗 LinkedIn:  
 https://www.linkedin.com/in/mukilvannan-m-0b9478286/
 
 ---
 
-⭐ *“Building skills step by step and working towards a career in Cybersecurity.”*
+⭐ *Focused on building real-world cybersecurity and intelligent systems*
