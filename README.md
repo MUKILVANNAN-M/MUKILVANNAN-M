@@ -1,51 +1,65 @@
-# Hi, I'm Mukil 👋
+# 👋 Hi, I'm Mukilvannan
 
-🎓 Computer Science Engineering Graduate from VIT  
-🔐 Aspiring Cybersecurity Analyst  
-💻 Passionate about Cybersecurity, Machine Learning, and System Design  
-
----
-
-## 🚀 Featured Projects
-
-🔐 **Password Strength Analyzer**  
-- Python-based tool for password security analysis  
-- Uses regex validation and SHA-256 hashing  
-👉 https://github.com/MUKILVANNAN-M/password-strength-analyzer  
-
-🌐 **Network Port Scanner**  
-- Python socket-based tool for scanning open ports  
-- Detects services and network vulnerabilities  
-👉 https://github.com/MUKILVANNAN-M/network-port-scanner  
-
-🧠 **AI Adaptive Learning System**  
-- Emotion-based content personalization using ML  
-
-📊 **E-Commerce Price Prediction**  
-- Regression-based ML model for price forecasting  
+🎓 Computer Science Engineering Graduate  
+💻 Passionate about AI, Machine Learning, Cybersecurity & IoT  
+🚀 Building real-world intelligent systems
 
 ---
 
-## 🛠️ Technical Skills
+## 🚀 Projects
 
-- Python | C++ | Java  
-- Machine Learning | NLP  
-- Cybersecurity | Networking  
-- Git | Linux | SQL  
-
----
-
-## 📚 Currently Learning
-- Advanced Cybersecurity Concepts  
-- Network Security  
-- Cloud Security (AWS)  
+### 🧠 AI-Driven Adaptive Learning System
+- Emotion detection using DeepFace (CNN)
+- Dynamic quiz generation using Gemini API (LLM)
+- Real-time adaptive learning system
 
 ---
 
-## 📫 Connect With Me
-🔗 LinkedIn:  
-https://www.linkedin.com/in/mukilvannan-m-0b9478286/
+### 📊 E-Commerce Price Prediction & Review Intelligence
+- Random Forest for price prediction
+- NLP sentiment analysis
+- LLM-based spam detection & summarization
+- Streamlit-based web application
 
 ---
 
-⭐ *Focused on building real-world cybersecurity and intelligent systems*
+### 💡 Adaptive Smart Lighting System
+- Pygame simulation for real-time traffic
+- Streamlit dashboard for monitoring
+- Achieved ~40% energy efficiency
+
+---
+
+### 🧠 Diabetes Prediction System
+- SVM-based classification model
+- Data preprocessing with StandardScaler
+- Model persistence using joblib
+
+---
+
+### 🔐 Cybersecurity Projects
+- RSA, SHA, MD5 implementations
+- Secure communication models
+
+---
+
+## 🛠 Skills
+
+**Languages:** Python, Java, C++  
+**AI/ML:** Machine Learning, Deep Learning, NLP  
+**Tools:** Git, Streamlit, OpenCV  
+**Domains:** Cybersecurity, IoT, Intelligent Systems  
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/mukilvannan-m-0b9478286/  
+- GitHub: https://github.com/MUKILVANNAN-M  
+
+---
+
+## ⚡ About Me
+- Passionate about building real-world tech solutions  
+- Interested in AI + Security + Cloud  
+- Always learning and improving 🚀
